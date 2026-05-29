@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Contribution Forensics"
+  short_description: "Validate portfolio claims from git, docs, and current code"
+  default_prompt: "Analyze this project's git history, docs, and latest code, separate team scope from my actual contributions, resolve risky claims, and draft portfolio-ready documents."
